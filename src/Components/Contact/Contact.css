@@ -1,0 +1,110 @@
+/* Title */
+.contact-title h1 {
+  text-align: center;
+  font-size: 36px;
+  color: #fff;
+  margin-top: 60px;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+/* Left side text */
+.contact-section {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.contact-left {
+  text-align: center;
+}
+
+.contact-left h1 {
+  font-size: 28px;
+  margin-bottom: 15px;
+background: linear-gradient(264deg, #DF8908, #B415FF);
+background-clip: text;
+-webkit-background-clip: text;
+-webkit-text-fill-color:transparent ;
+
+}
+
+.contact-left p {
+  font-size: 16px;
+  color: #ccc;
+}
+
+/* Form wrapper */
+.form {
+  display: flex;
+  justify-content: center;
+}
+
+form {
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+  width: 100%;
+  max-width: 600px;
+}
+
+/* Each input group */
+form div {
+  margin-bottom: 20px;
+}
+form textarea {
+  background: #222; 
+  width: 630px;     
+  color: #fff;  
+  border: none;         
+}
+
+
+/* Labels */
+form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #eee;
+}
+
+/* Inputs */
+form input {
+  width: 100%;
+  padding: 12px;
+  font-size: 14px;
+  border: 1px solid #333;
+  background: #222; 
+  color: #fff;      
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.3s, background 0.3s;
+}
+
+
+/* Message field as textarea */
+#message {
+  height: 120px;
+  
+}
+
+/* Button */
+form button {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+    background: linear-gradient(264deg, #DF8908, #B415FF);
+  color: black;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+  
+
+
+form button:hover {
+  transform: scale(1.05);
+}
